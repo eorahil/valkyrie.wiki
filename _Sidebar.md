@@ -1,3 +1,0 @@
-|._.|
-|[] English|
-|[] Español|
