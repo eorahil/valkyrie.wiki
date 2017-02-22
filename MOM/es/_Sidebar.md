@@ -1,8 +1,5 @@
-
-[[Inicio|ESMOMHome]]
-
-[[Creación de escenarios|ESMOMQuestGuide]]
-
+[[Inicio|ESMOMHome]]  
+[[Creación de escenarios|ESMOMQuestGuide]]  
 * [[Editor Gráfico|ESMOMQuestEditorGuide]]
  * [[Seleccion de Escenario|ESMOMQuestEditorGuideSelection]]
  * [[Menu|ESMOMQuestEditorGuideMenu]]
