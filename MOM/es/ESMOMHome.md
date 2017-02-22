@@ -1,28 +1,22 @@
 # Inicio
-Welcome to the valkyrie wiki!
+Bienvenido a la Wiki de Valkyrie !
 
-Quest Creation Guide:
-[[QuestGuide]]
+Guía de creación de misiones:
+[[ESMOMQuestGuide]] 
 
 # Roadmap
 
-## Some time soon (let me know what you want!)
-* Lieutenants
+## Pronto (se aceptan sugerencias!)
 * Audio
-* Expansion monsters
-* MoM activations
-* MoM Mythos
-* Quests fetchable from internet
+* Soporte multilenguaje
+* Misiones descargables 
 
-## A bit later
-* Linux/Android
-* Shadow Rune conversion (fetchable, not included)
-* Campaign support
+## Un poco después:
+* Mac/Linux/Android
+* Sistema de Campañas
 
-## Later
-* Content rating system
+## y luego:
+* Puntuación de contenidos.
 * IA
 * DOOM/Doom
 * D1E
-* MacOS/iOS
-* Localisation
