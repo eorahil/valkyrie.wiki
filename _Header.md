@@ -1,1 +1,0 @@
-Cabecera para todos mis wikis
