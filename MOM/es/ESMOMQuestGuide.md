@@ -1,27 +1,27 @@
-This guide will detail how to create a Descent Quest for Valkyrie.
+En esta guía se detallará cómo crear un escenario para Las Mansiones de la Locura Segunda Edicion en Valkyrie.
 
-# data location
+# Ubicación de los datos
 
-User quest data is stored in %AppData%/Valkyrie/Quests.
+La configuración y los escenarios del usuario se almacenan en %AppData%/Valkyrie
 
-Quests can either be individual file(s) in their own directory or they can be included in a Valkyrie package file.
+Los escenarios pueden ser ficheros sueltos en su propia carpeta o se pueden empaquetar en un fichero con extension .valkyrie.
 
-# Package Files
+# Fichero empaquetado
 
-Package Files are zip files with a .valkyrie extension that contain one or more quests. To extract rename to .zip and use a zip extractor. To create zip one or more quests and rename the file to have a .valkyrie extension.
+Los ficheros empaquetados son ficheros zip con extension .valkyrie que incluyen uno o varios escenarios. Para descomprimir renombrar el fichero a .zip y extraer de forma normal. Para crearlos, comprimir en zip uno o mas escenarios y renombrarlo con extension .valkyrie.
 
-# Graphical Editor
+# Editor Gráfico
 
-[[QuestEditorGuide]]
+[[Elementos|ESMOMQuestEditorGuide]]
 
-# Manual Editing
+# Edición Manual
 
-[[QuestIniDetails]]
+[[Estructura del fichero|ESMOMQuestIniDetails]]
 
 # Tutorial
 
-[[QuestCreationTutorial]]
+[[Guía Paso a Paso|ESMOMQuestCreationTutorial]]
 
-# Help
+# Ayuda
 
-If you are running into issues checking "valkyrie_Data/output_log.txt" will provide messages for common errors in quest data.  Please provide this file and your quest.ini with any issues filed.
+Si tienes problemas con la aplicacion, comprobando el fichero "valkyrie_Data/output_log.txt" se pueden obtener mensajes para los errores mas comunes en los datos de las misiones. Para solicitar soporte, incluir el contenido de este fichero y el propio quest.ini.
