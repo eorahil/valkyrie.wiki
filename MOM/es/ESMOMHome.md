@@ -1,7 +1,7 @@
 # Inicio
 Bienvenido a la Wiki de Valkyrie !
 
-Guía de creación de misiones:
+Guía de creación de escenarios:
 [[ESMOMQuestGuide]] 
 
 # Roadmap
