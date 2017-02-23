@@ -6,13 +6,13 @@ Guía de creación de misiones:
 
 # Roadmap
 
-## Pronto (se aceptan sugerencias!)
+## Pronto (¡se aceptan sugerencias!):
 * Audio
 * Soporte multilenguaje
-* Misiones descargables 
+* Mac/Linux/Android
 
 ## Un poco después:
-* Mac/Linux/Android
+* Misiones descargables 
 * Sistema de Campañas
 
 ## y luego:
