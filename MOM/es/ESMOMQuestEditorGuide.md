@@ -1,20 +1,20 @@
-[[QuestEditorGuideSelection]]
+[[Seleccion de Escenario|ESMOMQuestEditorGuideSelection]]
 
-[[QuestEditorGuideMenu]]
+[[Menú|ESMOMQuestEditorGuideMenu]]
 
-[[QuestEditorGuideQuest]]
+[[General|ESMOMQuestEditorGuideQuest]]
 
-[[QuestEditorGuideTile]]
+[[Piezas de Tablero|ESMOMQuestEditorGuideTile]]
 
-[[QuestEditorGuideDoor]]
+[[Puertas|ESMOMQuestEditorGuideDoor]]
 
-[[QuestEditorGuideToken]]
+[[Marcadores|ESMOMQuestEditorGuideToken]]
 
-[[QuestEditorGuideMonster]]
+[[Monstruos|ESMOMQuestEditorGuideMonster]]
 
-[[QuestEditorGuideMPlace]]
+[[Puntos de Generación|ESMOMQuestEditorGuideMPlace]]
 
-[[QuestEditorGuideEvent]]
+[[Eventos|ESMOMQuestEditorGuideEvent]]
 
-Or Return:
-[[QuestGuide]]
+Atrás:
+[[ESMOMQuestGuide]]
