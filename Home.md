@@ -1,27 +1,6 @@
 Welcome to the valkyrie wiki!
 
-Quest Creation Guide:
-[[QuestGuide]]
-
-# Roadmap
-
-## Some time soon (let me know what you want!)
-* Lieutenants
-* Audio
-* Expansion monsters
-* MoM activations
-* MoM Mythos
-* Quests fetchable from internet
-
-## A bit later
-* Linux/Android
-* Shadow Rune conversion (fetchable, not included)
-* Campaign support
-
-## Later
-* Content rating system
-* IA
-* DOOM/Doom
-* D1E
-* MacOS/iOS
-* Localisation
+| | |
+|:-:|:-:|
+|<img src="https://images-cdn.fantasyflightgames.com/filer_public/28/09/2809490a-b1f1-4bbd-ba89-2e91f057e2a2/dj01_sample.png" height="300">|<img src="https://images-cdn.fantasyflightgames.com/filer_public/78/eb/78eb41af-f50a-41c7-8223-36a87024c6d3/mad20_sample.png" height="300">|
+| [[Descent|HomeD2E]] | [[Mansions|MOMHome]] |
