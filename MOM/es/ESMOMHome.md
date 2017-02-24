@@ -1,5 +1,5 @@
 # Inicio
-Bienvenido a la Wiki de Valkyrie !
+Bienvenido a la Wiki de Valkyrie! La App para crear y jugar aventuras para Descent Segunda Edicion y Las Mansiones de la Locura Segunda Edición.
 
 [[Guía de creación de escenarios|ESMOMQuestGuide]] 
 
