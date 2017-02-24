@@ -1,10 +1,9 @@
 # Inicio
 Bienvenido a la Wiki de Valkyrie !
 
-Guía de creación de escenarios:
-[[ESMOMQuestGuide]] 
+[[Guía de creación de escenarios|ESMOMQuestGuide]] 
 
-# Roadmap
+# Hoja de Ruta
 
 ## Pronto (¡se aceptan sugerencias!):
 * Audio
@@ -15,7 +14,7 @@ Guía de creación de escenarios:
 * Misiones descargables 
 * Sistema de Campañas
 
-## y luego:
+## Y luego:
 * Puntuación de contenidos.
 * IA
 * DOOM/Doom
