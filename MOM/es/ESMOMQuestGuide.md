@@ -2,25 +2,25 @@ En esta guía se detallará cómo crear un escenario para Las Mansiones de la Lo
 
 # Ubicación de los datos
 
-La configuración y los escenarios del usuario se almacenan en %AppData%/Valkyrie
+La configuración y los escenarios del usuario se almacenan en **%AppData%/Valkyrie**.
 
-Los escenarios pueden ser ficheros sueltos en su propia carpeta o se pueden empaquetar en un fichero con extension .valkyrie.
+Los escenarios pueden ser ficheros sueltos en su propia carpeta o se pueden empaquetar en un fichero con extension **.valkyrie**.
 
 # Fichero empaquetado
 
-Los ficheros empaquetados son ficheros zip con extension .valkyrie que incluyen uno o varios escenarios. Para descomprimir renombrar el fichero a .zip y extraer de forma normal. Para crearlos, comprimir en zip uno o mas escenarios y renombrarlo con extension .valkyrie.
+Los ficheros empaquetados son ficheros zip con extension **.valkyrie** que incluyen uno o varios escenarios. Para descomprimir renombrar el fichero a **.zip** y extraer de forma normal. Para crearlos, comprimir en zip uno o mas escenarios y renombrarlo con extension **.valkyrie**.
 
 # Editor Gráfico
 
-[[Elementos|ESMOMQuestEditorGuide]]
+El siguiente documento describe los elementos del editor gráfico: [[Elementos|ESMOMQuestEditorGuide]]
 
 # Edición Manual
 
-[[Estructura del fichero|ESMOMQuestIniDetails]]
+Se puede modificar el escenario manualmente siguiendo las siguientes indicaciones:[[Estructura del fichero|ESMOMQuestIniDetails]]
 
 # Tutorial
 
-[[Guía Paso a Paso|ESMOMQuestCreationTutorial]]
+Tutorial paso a paso de creacion de una aventura de prueba [[Guía Paso a Paso|ESMOMQuestCreationTutorial]]
 
 # Ayuda
 
