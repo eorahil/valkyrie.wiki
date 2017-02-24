@@ -3,18 +3,18 @@ Bienvenido a la Wiki de Valkyrie !
 
 [[Guía de creación de escenarios|ESMOMQuestGuide]] 
 
-# Hoja de Ruta
+## Hoja de Ruta
 
-## Pronto (¡se aceptan sugerencias!):
+### Pronto (¡se aceptan sugerencias!):
 * Audio
 * Soporte multilenguaje
 * Mac/Linux/Android
 
-## Un poco después:
+### Un poco después:
 * Misiones descargables 
 * Sistema de Campañas
 
-## Y luego:
+### Y luego:
 * Puntuación de contenidos.
 * IA
 * DOOM/Doom
