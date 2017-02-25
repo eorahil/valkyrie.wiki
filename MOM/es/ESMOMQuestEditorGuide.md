@@ -1,20 +1,20 @@
-[[Seleccion de Escenario|ESMOMQuestEditorGuideSelection]]
+[[Seleccion de Escenario|ESMOMQuestEditorGuideSelection]]: Pantalla para seleccionar el escenario a editar.
 
-[[Menú|ESMOMQuestEditorGuideMenu]]
+[[Menú|ESMOMQuestEditorGuideMenu]]: Opciones disponibles en el menu de edición de escenarios.
 
-[[General|ESMOMQuestEditorGuideQuest]]
+[[Escenario|ESMOMQuestEditorGuideQuest]]: Definicion del propio escenario.
 
-[[Piezas de Tablero|ESMOMQuestEditorGuideTile]]
+[[Piezas de Tablero|ESMOMQuestEditorGuideTile]]: Selección y colocación de las piezas de tablero del escenario. 
 
-[[Puertas|ESMOMQuestEditorGuideDoor]]
+[[Puertas|ESMOMQuestEditorGuideDoor]]: Selección y colocación de puertas y paredes del escenario.
 
-[[Marcadores|ESMOMQuestEditorGuideToken]]
+[[Marcadores|ESMOMQuestEditorGuideToken]]: Selección y colocación de los posibles marcadores en el tablero del escenario.
 
-[[Monstruos|ESMOMQuestEditorGuideMonster]]
+[[Monstruos|ESMOMQuestEditorGuideMonster]]: Selección y colocación e monstruos del escenario.
 
-[[Puntos de Generación|ESMOMQuestEditorGuideMPlace]]
+[[Puntos de Generación|ESMOMQuestEditorGuideMPlace]]: Selección y colocación de puntos de generación de monstruos.
 
-[[Eventos|ESMOMQuestEditorGuideEvent]]
+[[Eventos|ESMOMQuestEditorGuideEvent]]: Selección y configuración de los eventos del escenario.
 
 Atrás:
 [[ESMOMQuestGuide]]
