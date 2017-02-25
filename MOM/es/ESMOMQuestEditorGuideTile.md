@@ -16,4 +16,4 @@
 
 6. Rotación: Gira la pieza seleccionada 90 grados en sentido contrario a las agujas del reloj. Pivotando sobre el cursor de posición.
 
-## Volver: Regresa al último componente seleccionado.
+7. Volver: Regresa al último componente seleccionado.
