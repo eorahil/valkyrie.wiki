@@ -1,33 +1,19 @@
 [[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
-# Token Selection
+# Selección de Marcadores
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Token.png)
 
-## Door
+1. **Marcador**: Selector de componentes en modo **Marcador**. 
 
-This is the component selector, pressing this will allow you to select, create and delete components.
+2. **Nombre**: Nombre del marcador seleccionado Pulsando en el podemos cambiar entre todos los marcadores existentes o agregar uno nuevo.
 
-## Name (SearchPuddle)
+3. **Editar (E)**: Edita el nombre del marcador seleccionado.
 
-This is the component name, pressing this will allow you to select and create Tokens.
+4. **Posición**: Activa el modo posicionar marcador. Podemos pulsar sobre el tablero para mover el marcador seleccionado a la nueva posición.
 
-## E
+5. **Tipo**: Edita el Tipo de Marcador seleccionado.
 
-This button is for renaming the component.
+6. **Evento**: Edita el evento que activa la exploración del marcador. (ver componente Evento)
 
-## Position
-
-Select this then select somewhere on the board to place the token.
-
-## Type (search-token)
-
-This allow you to select the Token Type
-
-## Event
-
-Select this edit the door's event properties.
-
-## Back
-
-Return to last selected component.
+7. **Volver**: Regresa al último componente seleccionado.
