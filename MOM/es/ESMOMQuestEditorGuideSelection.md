@@ -1,4 +1,4 @@
-[[ESMOMQuestEditorGuide]]
+[[Volver al Editor de Escenarios|ESMOMQuestEditorGuide]]
 
 # Quest Selection
 
