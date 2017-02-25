@@ -1,21 +1,21 @@
 [[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
-# Quest Selection
+# Menu
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Menu.png)
 
-## Save
+## Guardar
 
-Save the quest to quest.ini and reload.
+Guarda el escenario en el archivo **quest.ini** y lo recarga.
 
-## Reload
+## Recargar
 
-Reload the quest.ini from the drive.  This will revert unsaved changes and read any manual editing of the data.
+Recarga el escenario desde el archivo **quest.ini** en el disco. Esto revertirá los cambios no guardados y cargará los cambios hechos manualmente en el archivo.
 
-## Main Menu
+## Menú Principal
 
-Return to the main menu.
+Vuelve al menú principal de Valkyrie.
 
-## Cancel
+## Cancelar
 
-Return to the editor.
+Vuelve al editor de escenarios.
