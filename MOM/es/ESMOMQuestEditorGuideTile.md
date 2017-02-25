@@ -1,33 +1,19 @@
 [[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
-# Tile Selection
+# Selección de Piezas de Tablero
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Tile.png)
 
-## Tile
+1. Pieza: Selector de componentes en modo "Piezas".
 
-This is the component selector, pressing this will allow you to select, create and delete components.
+2. Nombre: Nombre de la Pieza seleccionada. Pulsando en ella podemos cambiar entre todas las piezas existentes o agregar una nueva.
 
-## Name (Entry)
+3. E (Editar): Edita el nombre de la Pieza seleccionada.
 
-This is the component name, pressing this will allow you to select and create tiles.
+4. Tipo de Pieza: Edita el tipo de Pieza seleccionada.
 
-## E
+5. Posición: Activa el modo posicionar pieza. Podemos pulsar sobre el tablero para mover la pieza seleccionada a la nueva posición.
 
-This button is for renaming the component.
+6. Rotación: Gira la pieza seleccionada 90 grados en sentido contrario a las agujas del reloj. Pivotando sobre el cursor de posición.
 
-## Tile Type (TileSide2B)
-
-This button is for selecting the tile.
-
-## Position
-
-Select this then select somewhere on the board to place the tile.
-
-## Rotation
-
-Select this to rotate the tile.
-
-## Back
-
-Return to last selected component.
+## Volver: Regresa al último componente seleccionado.
