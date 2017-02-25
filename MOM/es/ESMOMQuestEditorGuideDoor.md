@@ -4,11 +4,9 @@
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Door.png)
 
-1. Puerta: Selector de componentes.
+1. Puerta: Selector de componentes en modo **Puerta**
 
-## Name (Locked)
-
-This is the component name, pressing this will allow you to select and create tiles.
+2. Nombre: Nombre de la puerta.This is the component name, pressing this will allow you to select and create tiles.
 
 ## E
 
