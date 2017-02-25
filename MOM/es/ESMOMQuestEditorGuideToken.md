@@ -1,4 +1,5 @@
-[[QuestEditorGuide]]
+[[Volver a Creación de Escenarios|ESMOMQuestGuide]]
+
 # Token Selection
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Token.png)
