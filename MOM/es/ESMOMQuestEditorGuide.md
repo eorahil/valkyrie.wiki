@@ -1,4 +1,4 @@
-[[Volver a Inicio|ESMOMQuestGuide]]
+[[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
 ## Elementos del Editor de Escenarios
 
