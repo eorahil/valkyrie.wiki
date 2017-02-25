@@ -12,4 +12,6 @@
 
 4. Niveles de Peligro: Número de turnos en los que se activan los niveles de peligro Menoss, Mayor y Mortal.
 
-5. Volver: Regresa al ultimo elemento seleccionado.
+5. Expansiones Requeridas: Selector para marcar las expansiones requeridas para jugar este escenario.
+
+6. Volver: Regresa al ultimo elemento seleccionado.
