@@ -1,12 +1,10 @@
 [[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
-# Door Selection
+# Selección de Puertas
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Door.png)
 
-## Door
-
-This is the component selector, pressing this will allow you to select, create and delete components.
+1. Puerta: Selector de componentes.
 
 ## Name (Locked)
 
