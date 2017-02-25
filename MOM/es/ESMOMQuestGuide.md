@@ -12,16 +12,16 @@ Los ficheros empaquetados son ficheros zip con extension **.valkyrie** que inclu
 
 # Editor Gráfico
 
-El siguiente documento describe los elementos del editor gráfico: [[Elementos|ESMOMQuestEditorGuide]]
+Para crear un escenario con el editor grafico incluido en Valkyrie aprende los distintos controles: [[Elementos del Editor de Escenarios|ESMOMQuestEditorGuide]]
 
 # Edición Manual
 
-Se puede modificar el escenario manualmente siguiendo las siguientes indicaciones:[[Estructura del fichero|ESMOMQuestIniDetails]]
+Se puede modificar el escenario manualmente modificando su fichero de datos conociendo su estructura:[[Estructura del fichero|ESMOMQuestIniDetails]]
 
 # Tutorial
 
-Tutorial paso a paso de creacion de una aventura de prueba [[Guía Paso a Paso|ESMOMQuestCreationTutorial]]
+Tutorial paso a paso de creacion de una aventura de prueba mediante el Editor Gráfico [[Guía Aventura Ejemplo|ESMOMQuestCreationTutorial]]
 
 # Ayuda
 
-Si tienes problemas con la aplicacion, comprobando el fichero "valkyrie_Data/output_log.txt" se pueden obtener mensajes para los errores mas comunes en los datos de las misiones. Para solicitar soporte, incluir el contenido de este fichero y el propio quest.ini.
+Si tienes problemas con la aplicacion, comprobando el fichero "valkyrie_Data/output_log.txt" se pueden obtener mensajes para los errores mas comunes en los datos de las misiones. Para reportar problemas, incluir en la petición el contenido de este fichero y el propio quest.ini.
