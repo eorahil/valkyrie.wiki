@@ -1,3 +1,7 @@
+[[Volver a Inicio|ESMOMQuestGuide]]
+
+## Elementos del Editor de Escenarios
+
 [[Seleccion de Escenario|ESMOMQuestEditorGuideSelection]]: Pantalla para seleccionar el escenario a editar.
 
 [[Menú|ESMOMQuestEditorGuideMenu]]: Opciones disponibles en el menu de edición de escenarios.
@@ -15,6 +19,3 @@
 [[Puntos de Generación|ESMOMQuestEditorGuideMPlace]]: Selección y colocación de puntos de generación de monstruos.
 
 [[Eventos|ESMOMQuestEditorGuideEvent]]: Selección y configuración de los eventos del escenario.
-
-Atrás:
-[[ESMOMQuestGuide]]
