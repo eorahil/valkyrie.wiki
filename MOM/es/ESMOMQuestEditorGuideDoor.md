@@ -6,28 +6,16 @@
 
 1. Puerta: Selector de componentes en modo **Puerta**
 
-2. Nombre: Nombre de la puerta.This is the component name, pressing this will allow you to select and create tiles.
+2. Nombre: Nombre de la puerta seleccionada. Pulsando en ella podemos cambiar entre todas las puertas existentes o agregar una nueva.
 
-## E
+3. E (Editar): Edita el nombre de la Puerta seleccionada.
 
-This button is for renaming the component.
+4. Posición: Activa el modo posicionar puerta. Podemos pulsar sobre el tablero para mover la puerta seleccionada a la nueva posición.
 
-## Position
+5. Rotacion: Gira la puerta seleccionada 90 grados.
 
-Select this then select somewhere on the board to place the door.
+6. Color: Edita el color de la puerta.
 
-## Rotation
+7. Evento: Edita el evento de apertura de la puerta (ver componente Evento).
 
-Select this to rotate the door.
-
-## Color
-
-Select this to select a door color.
-
-## Event
-
-Select this edit the door's event properties.
-
-## Back
-
-Return to last selected component.
+8. Volver: Regresa al ultimo componente seleccionado
