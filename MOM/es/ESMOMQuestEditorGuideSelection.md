@@ -1,49 +1,49 @@
-[[Volver al Editor de Escenarios|ESMOMQuestEditorGuide]]
+[[Volver al Editor Gráfico de Escenarios|ESMOMQuestEditorGuide]]
 
-# Quest Selection
+# Selección de Escenarios
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/CopyList.png)
 
-## List
+## Lista
 
-Editable quests.  Not that this does not include quests that are included with Valkyrie or that are in valkyrie package files.  These quests can be copied with the copy function before editing.
+Escenarios editables. Tener en cuenta que esto no incluye escenarios que se distribuyan con Valkyrie o que estén en un fichero comprimido **.valkyrie**. Estos escenarios se deben copiar con la funcion correspondiente antes de poder ser editados.
 
-## Back
+## Volver
 
-Main menu.
+Menú principal.
 
-## Delete
+## Eliminar
 
-List of quests to delete.
+Lista de escenarios a borrar.
 
-## Copy
+## Copiar
 
-List of quests to Copy
+Lista de escenarios a copiar 
 
-## New
+## Nuevo
 
-Create a new quest (adds to list)
+Crea un escenario nuevo (lo añade a la lista)
 
-# Delete
+# Eliminar
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/DeleteList.png)
 
-## List
+## Lista
 
-A list of quests that are not in packages or included as standard, clicking will delete.
+Lista de escenarios a borrar. Haciendo click serán eliminados. Esta lista no incluye escenarios distribuidos con Valkyrie ni escenarios dentro de paquetes *.valkirie*.
 
-## Back
+## Volver
 
-Return to quest selection.
+Volver a la selección de escenarios.
 
-# Copy
+# Copiar
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/CopyList.png)
 
-## List
+## Lista
 
-A list of all quests, clicking will create a copy.
+Lista con todos los escenarios. Haciendo click se copiará el escenario seleccionado.
 
-## Back
+## Volver
 
-Return to quest selection.
+Volver a la selección de escenarios.
