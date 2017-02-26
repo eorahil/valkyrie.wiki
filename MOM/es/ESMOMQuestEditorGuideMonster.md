@@ -1,34 +1,22 @@
 [[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
-# Monster Selection
+# Selección de Monstruos
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Monster.png)
 
-## Monster
+1. **Monstruo**: Selector de componentes en modo *Monstruo*.
 
-This is the component selector, pressing this will allow you to select, create and delete components.
+2. **Nombre**: Nombre del monstruo seleccionado. Pulsando en el podemos cambiar entre todos los monstruos existentes o agregar uno nuevo.
 
-## Name (Intro)
+3. **Editar (E)**: Edita el nombre del monstruo seleccionado.
 
-This is the component name, pressing this will allow you to select and create Monster groups.
+4. **Posición**: Activa el modo posicionar monstruo. Podemos pulsar sobre el tablero para mover el monstruo seleccionado a la nueva posición.
 
-## E
+5. **Evento**: Edita los eventos que activan la aparición/derrota del monstruo. (ver componente Evento)
 
-This button is for renaming the component.
+6. **Colocación**: Edita la aparición del monstruo en función del numero de jugadores.
 
-## Position
-
-Select this then select somewhere on the board to place the monster group.  If MPlaces are used, this is where the camera will move.
-
-## Event
-
-This takes you to a screen to edit the event properties of the monster group.
-
-## Placement
-
-This takes you to a screen to manage individual monster placement (see below).
-
-## Unique (Normal)
+7. **Modo**: Edita el 
 
 Press this to make the group unique (has a highlight and 'Defeat Unique' option).
 
