@@ -1,33 +1,17 @@
 [[Volver a Creación de Escenarios|ESMOMQuestGuide]]
 
-# MPlace Selection
+# Selección de Puntos de Generación
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/MPlace.png)
 
-## Door
+1. Generador: Selector de componentes en modo "Puntos de Generación".
 
-This is the component selector, pressing this will allow you to select, create and delete components.
+2. **Nombre**: Nombre del Punto de Generación seleccionado. Pulsando en ella podemos cambiar entre todos los puntos de generación existentes o agregar uno nuevo.
 
-## Name (FmMaster)
+3. **E (Editar)**: Edita el nombre del Punto de Generación seleccionado.
 
-This is the component name, pressing this will allow you to select and create MPlaces.
+4. **Posición**: Activa el modo posicionar Punto de Generación. Podemos pulsar sobre el tablero para mover el punto de generación seleccionado a la nueva posición.
 
-## E
+5. **Maestro/Esbirro**: Alterna el punto de generación entre punto de maestro o punto de esbirros.
 
-This button is for renaming the component.
-
-## Position
-
-Select this then select somewhere on the board to place the monster (top left for horizonal, top right for vertical).
-
-## Rotate
-
-This allow you to change between right and down rotation (leave at right for small and huge sizes, this is used for medium and massive sizes (non-square).
-
-## Type (Master)
-
-Select this to change between master and minion.
-
-## Back
-
-Return to last selected component.
+6. **Volver**: Regresa al último componente seleccionado.
