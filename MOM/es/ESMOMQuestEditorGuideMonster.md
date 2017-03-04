@@ -34,6 +34,6 @@
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/MonsterPlacement.png)
 
-Esta pantalla contiene una lista de Puntos de Aparición utilizados para colocar individualmente a los monstruos. Si el numero de jugadores actual contiene algun **Punto de Aparición**, estos serán utilizados. En caso contrario se utilizará la posición del monstruo.
+1. 2/3/4 Jugadores: Esta pantalla contiene una lista de Puntos de Aparición utilizados para colocar individualmente a los monstruos. Si el numero de jugadores actual contiene algun **Punto de Aparición**, estos serán utilizados. En caso contrario se utilizará la posición del monstruo.
 
-## Volver: Regresar al menú de Monstruos
+2. Volver: Regresar al menú de Monstruos.
